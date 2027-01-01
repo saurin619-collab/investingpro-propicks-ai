@@ -1,0 +1,2 @@
+month,period,holdings,portfolio_return_pct,nifty_smallcap250_pct,excess_pct,method
+2026-12,2026-12-02 to 2026-12-31,20,-6.43,-2.16,-4.27,"equal weight; market-cap change (Stockscan), excl. dividends"
