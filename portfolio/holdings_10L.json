@@ -1,0 +1,162 @@
+{
+ "rows": [
+  {
+   "symbol": "PVRINOX",
+   "name": "PVR INOX",
+   "group": "Momentum",
+   "qty": 34,
+   "buy_price": 1607.6,
+   "buy_date": "2027-01-01"
+  },
+  {
+   "symbol": "SSWL",
+   "name": "Steel Strips Wheels",
+   "group": "Momentum",
+   "qty": 108,
+   "buy_price": 514.15,
+   "buy_date": "2027-01-01"
+  },
+  {
+   "symbol": "SHARDAMOTR",
+   "name": "Sharda Motor",
+   "group": "Momentum",
+   "qty": 48,
+   "buy_price": 1136.9,
+   "buy_date": "2027-01-01"
+  },
+  {
+   "symbol": "ZENSARTECH",
+   "name": "Zensar Technologies",
+   "group": "Momentum",
+   "qty": 98,
+   "buy_price": 562.55,
+   "buy_date": "2027-01-01"
+  },
+  {
+   "symbol": "AKUMS",
+   "name": "Akums Drugs",
+   "group": "Momentum",
+   "qty": 62,
+   "buy_price": 892.8,
+   "buy_date": "2027-01-01"
+  },
+  {
+   "symbol": "ENGINERSIN",
+   "name": "Engineers India",
+   "group": "Momentum",
+   "qty": 162,
+   "buy_price": 341.25,
+   "buy_date": "2027-01-01"
+  },
+  {
+   "symbol": "BLS",
+   "name": "BLS International",
+   "group": "Momentum",
+   "qty": 205,
+   "buy_price": 270.9,
+   "buy_date": "2027-01-01"
+  },
+  {
+   "symbol": "AJAXENGG",
+   "name": "Ajax Engineering",
+   "group": "Momentum",
+   "qty": 71,
+   "buy_price": 771.8,
+   "buy_date": "2027-01-01"
+  },
+  {
+   "symbol": "VADILALIND",
+   "name": "Vadilal Industries",
+   "group": "Momentum",
+   "qty": 6,
+   "buy_price": 8190.0,
+   "buy_date": "2027-01-01"
+  },
+  {
+   "symbol": "FSL",
+   "name": "Firstsource Solutions",
+   "group": "Momentum",
+   "qty": 198,
+   "buy_price": 280.55,
+   "buy_date": "2027-01-01"
+  },
+  {
+   "symbol": "JUSTDIAL",
+   "name": "Just Dial",
+   "group": "Momentum",
+   "qty": 82,
+   "buy_price": 671.1,
+   "buy_date": "2027-01-01"
+  },
+  {
+   "symbol": "ACE",
+   "name": "Action Construction",
+   "group": "Momentum",
+   "qty": 41,
+   "buy_price": 1335.1,
+   "buy_date": "2027-01-01"
+  },
+  {
+   "symbol": "ALIVUS",
+   "name": "Alivus Life Sciences",
+   "group": "Momentum",
+   "qty": 35,
+   "buy_price": 1550.8,
+   "buy_date": "2027-01-01"
+  },
+  {
+   "symbol": "THOMASCOOK",
+   "name": "Thomas Cook",
+   "group": "Momentum",
+   "qty": 466,
+   "buy_price": 119.08,
+   "buy_date": "2027-01-01"
+  },
+  {
+   "symbol": "GNFC",
+   "name": "GNFC",
+   "group": "Deep value",
+   "qty": 132,
+   "buy_price": 418.4,
+   "buy_date": "2027-01-01"
+  },
+  {
+   "symbol": "CHENNPETRO",
+   "name": "Chennai Petroleum",
+   "group": "Deep value",
+   "qty": 48,
+   "buy_price": 1145.7,
+   "buy_date": "2027-01-01"
+  },
+  {
+   "symbol": "VERTIS",
+   "name": "Vertis InvIT",
+   "group": "InvIT",
+   "qty": 485,
+   "buy_price": 114.5,
+   "buy_date": "2027-01-01"
+  },
+  {
+   "symbol": "INDUSINVIT",
+   "name": "Indus Infra Trust",
+   "group": "InvIT",
+   "qty": 427,
+   "buy_price": 130.08,
+   "buy_date": "2027-01-01"
+  }
+ ],
+ "meta": [
+  {
+   "label": "Capital",
+   "value": "₹10,00,000"
+  },
+  {
+   "label": "Rebalance",
+   "value": "1 Jan 2027, equal weight ₹55,556 per stock, buy price = NSE close 1 Jan 2027 (DalalOS)"
+  },
+  {
+   "label": "Strategy",
+   "value": "Strategy v3, github.com/saurin619-collab/investingpro-propicks-ai"
+  }
+ ]
+}
